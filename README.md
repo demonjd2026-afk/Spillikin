@@ -22,6 +22,12 @@ Column lineage for coding agents: Spillikin turns a SQL project into a column-le
   <a href="LICENSE"><img alt="Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"></a>
 </p>
 
+<div align="center">
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/demonjd2026-afk-spillikin-ywyqky?v=22e09cec829411520f93f80a86b21615)](https://m8ven.ai/mcp/demonjd2026-afk-spillikin-ywyqky?s=readme)
+
+</div>
+
 Built by [Jayanth Dolai](https://www.linkedin.com/in/jayanth-dolai-7b115213a/) for the **[Relate by Neo4j Hackathon](https://relate.devpost.com/)**. A spillikin is a stick in the game of pick-up sticks: you win by lifting one out without disturbing the pile.
 
 ## Contents
